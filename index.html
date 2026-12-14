@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nicolas Carvalho · Desenvolvedor front-end e back-end</title>
-    <meta name="description" content="Portfólio de Nicolas Carvalho, desenvolvedor front-end e back-end de 18 anos em São Paulo. Sites, APIs e sistemas com JavaScript, Node.js, MySQL e Java.">
+    <meta name="description" content="Portfólio de Nicolas Carvalho, desenvolvedor front-end e back-end de 18 anos em São Paulo. Robô tutor com IA, SaaS, jogos 3D e APIs com React, Next.js, TypeScript e Node.js.">
     <meta name="author" content="Nicolas Carvalho">
     <link rel="canonical" href="https://portnick.vercel.app/">
     <meta name="theme-color" content="#F0F0EC" media="(prefers-color-scheme: light)">
@@ -15,7 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://portnick.vercel.app/">
     <meta property="og:title" content="Nicolas Carvalho · Desenvolvedor front-end e back-end">
-    <meta property="og:description" content="Sites, APIs e sistemas com JavaScript, Node.js, MySQL e Java. Aberto a projetos freelance.">
+    <meta property="og:description" content="Robô tutor com IA, SaaS, jogos 3D e APIs com React, Next.js, TypeScript e Node.js. Aberto a projetos freelance.">
     <meta property="og:image" content="https://portnick.vercel.app/assets/og-imagem.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -58,7 +58,7 @@
             "@type": "EducationalOrganization",
             "name": "UNASP SP - Centro Universitário Adventista de São Paulo"
         },
-        "knowsAbout": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Express", "MySQL", "Java"]
+        "knowsAbout": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Express", "MySQL", "PostgreSQL", "Three.js", "Docker", "Java"]
     }
     </script>
 
@@ -179,7 +179,7 @@
                             <span class="nome-camada nome-camada--tinta"><span class="linha"><span class="linha-texto">Nicolas</span></span><span class="linha"><span class="linha-texto">Carvalho</span></span></span>
                         </span>
                     </h1>
-                    <p class="hero-sub" data-i18n="hero.subtitulo">Desenvolvedor front-end e back-end. Crio interfaces com React e Next.js e APIs com Node.js e MySQL.</p>
+                    <p class="hero-sub" data-i18n="hero.subtitulo">Desenvolvedor front-end e back-end. Crio interfaces com React e Next.js, APIs com Node.js e produtos com IA.</p>
                     <div class="hero-acoes">
                         <a class="botao botao--primario" href="#portfolio">
                             <span data-i18n="hero.verProjetos">Ver projetos</span>
@@ -215,7 +215,7 @@
             <div class="container sobre-grade">
                 <h2 class="titulo-secao" id="sobre-titulo" data-revelar><span class="titulo-mascara" data-i18n="sobre.titulo">Sobre mim</span></h2>
                 <div class="sobre-texto">
-                    <p class="sobre-declaracao" data-revelar data-i18n-html="sobre.texto">Tenho 18 anos, moro em São Paulo, sou PCD e estou no último ano do <mark>técnico em TI integrado ao ensino médio</mark> na UNASP SP. Crio <mark>sites e aplicações web completas e responsivas</mark> com React, Next.js, TypeScript e Tailwind CSS, e cuido do <mark>back-end com Node.js e MySQL</mark>.</p>
+                    <p class="sobre-declaracao" data-revelar data-i18n-html="sobre.texto">Tenho 18 anos, moro em São Paulo, sou PCD e concluí o <mark>técnico em TI integrado ao ensino médio</mark> na UNASP SP. Crio <mark>sites e aplicações web completas e responsivas</mark> com React, Next.js, TypeScript e Tailwind CSS, e cuido do <mark>back-end com Node.js, MySQL e PostgreSQL</mark>.</p>
                     <p class="sobre-complemento" data-revelar data-i18n="sobre.complemento">Tenho noções de UX/UI e sigo estudando rumo ao desenvolvimento full-stack. Gosto de desafio, e o sonho é ser full-stack em uma grande empresa ou projeto.</p>
                 </div>
                 <dl class="fatos" data-revelar-filhos>
@@ -255,6 +255,7 @@
                         <button class="filtro" type="button" data-filtro="front-end" aria-pressed="false" data-i18n="portfolio.filtro.frontend">Front-end</button>
                         <button class="filtro" type="button" data-filtro="back-end" aria-pressed="false" data-i18n="portfolio.filtro.backend">Back-end</button>
                         <button class="filtro" type="button" data-filtro="full-stack" aria-pressed="false" data-i18n="portfolio.filtro.fullstack">Full-stack</button>
+                        <button class="filtro" type="button" data-filtro="jogos" aria-pressed="false" data-i18n="portfolio.filtro.jogos">Jogos e 3D</button>
                     </div>
                 </div>
 
@@ -277,7 +278,7 @@
             <div class="container skills-grade">
                 <div class="skills-cabeca">
                     <h2 class="titulo-secao" id="skills-titulo" data-revelar><span class="titulo-mascara" data-i18n="skills.titulo">Skills</span></h2>
-                    <p class="secao-intro" data-revelar data-i18n="skills.intro">As tecnologias do meu dia a dia. Pode apertar as teclas.</p>
+                    <p class="secao-intro" data-revelar data-i18n="skills.intro">As tecnologias que uso e estudo. Pode apertar as teclas.</p>
                 </div>
 
                 <div class="teclado" data-revelar>
@@ -299,6 +300,7 @@
                             <li class="tecla" data-tec="nodejs"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-nodejs"></use></svg><span>Node.js</span></li>
                             <li class="tecla" data-tec="express"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-express"></use></svg><span>Express</span></li>
                             <li class="tecla" data-tec="mysql"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-mysql"></use></svg><span>MySQL</span></li>
+                            <li class="tecla" data-tec="postgresql"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-postgresql"></use></svg><span>PostgreSQL</span></li>
                             <li class="tecla" data-tec="java"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-java"></use></svg><span>Java</span></li>
                             <li class="tecla" data-tec="python"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-python"></use></svg><span>Python</span></li>
                             <li class="tecla" data-tec="cpp"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-cpp"></use></svg><span>C++</span></li>
@@ -309,6 +311,7 @@
                         <ul class="teclado-teclas">
                             <li class="tecla" data-tec="git"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-git"></use></svg><span>Git</span></li>
                             <li class="tecla" data-tec="github"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-github"></use></svg><span>GitHub</span></li>
+                            <li class="tecla" data-tec="docker"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-docker"></use></svg><span>Docker</span></li>
                             <li class="tecla" data-tec="vscode"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-vscode"></use></svg><span>VS Code</span></li>
                             <li class="tecla" data-tec="intellij"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-intellij"></use></svg><span>IntelliJ</span></li>
                         </ul>
@@ -316,6 +319,7 @@
                     <div class="teclado-linha">
                         <h3 class="tecla tecla--mod tecla--u125"><svg class="tecla-mod-icone" aria-hidden="true"><use href="assets/icones.svg#brilho"></use></svg><span data-i18n="skills.grupo.extras">Extras</span></h3>
                         <ul class="teclado-teclas">
+                            <li class="tecla" data-tec="threejs"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#t-threejs"></use></svg><span>Three.js</span></li>
                             <li class="tecla" data-tec="uxui"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#paleta"></use></svg><span>UX/UI</span></li>
                             <li class="tecla" data-tec="hardware"><svg class="tecla-logo" aria-hidden="true"><use href="assets/icones.svg#chip"></use></svg><span>Hardware</span></li>
                         </ul>
@@ -394,12 +398,12 @@
                 <div class="carreira-itens">
                     <article class="marco" data-revelar>
                         <p class="marco-meta">
-                            <span class="selo" data-i18n="carreira.formacao.status">Último ano</span>
+                            <span class="selo" data-i18n="carreira.formacao.status">Concluído</span>
                             <span data-i18n="carreira.formacao.datas">jan. 2024 a dez. 2026</span>
                         </p>
                         <h3 class="marco-titulo" data-i18n="carreira.formacao.titulo">Técnico em TI integrado ao ensino médio</h3>
                         <p class="marco-local" data-i18n="carreira.formacao.instituicao">UNASP SP, Centro Universitário Adventista de São Paulo</p>
-                        <p class="marco-texto" data-i18n="carreira.formacao.descricao">Formação técnica junto com o ensino médio: programação, desenvolvimento web, banco de dados, redes e outras áreas essenciais de TI.</p>
+                        <p class="marco-texto" data-i18n="carreira.formacao.descricao">Formação técnica junto com o ensino médio: programação, desenvolvimento web, banco de dados, redes e outras áreas essenciais de TI. TCC aprovado com nota 10: a Cogni, robô tutor com inteligência artificial.</p>
                     </article>
                     <article class="marco" data-revelar>
                         <p class="marco-meta">
@@ -410,6 +414,24 @@
                         <p class="marco-local" data-i18n="carreira.profissional.local">Web, back-end e sistemas</p>
                         <p class="marco-texto" data-i18n="carreira.profissional.descricao">Busco projetos que me deixem aplicar e expandir o que sei. Tenho base intermediária em front-end e back-end e topo desafios com tecnologias diferentes.</p>
                     </article>
+                </div>
+
+                <div class="reconhecimentos" data-revelar>
+                    <h3 class="reconhecimentos-rotulo" data-i18n="carreira.reconhecimentos.titulo">Reconhecimentos</h3>
+                    <ul class="reconhecimentos-lista">
+                        <li class="reconhecimento">
+                            <h4 class="reconhecimento-titulo" data-i18n="carreira.reconhecimentos.sipic.titulo">3º lugar em Tecnologia, III SIPIC</h4>
+                            <p class="reconhecimento-texto" data-i18n="carreira.reconhecimentos.sipic.texto">Simpósio de Pré-Iniciação Científica do UNASP, com o artigo sobre a Cogni. Outubro de 2026.</p>
+                        </li>
+                        <li class="reconhecimento">
+                            <h4 class="reconhecimento-titulo" data-i18n="carreira.reconhecimentos.tcc.titulo">TCC nota 10</h4>
+                            <p class="reconhecimento-texto" data-i18n="carreira.reconhecimentos.tcc.texto">Banca do técnico em TI do UNASP, com a Cogni. Outubro de 2026.</p>
+                        </li>
+                        <li class="reconhecimento">
+                            <h4 class="reconhecimento-titulo" data-i18n="carreira.reconhecimentos.wco.titulo">Criatividade e Inovação, 4 h</h4>
+                            <p class="reconhecimento-texto" data-i18n="carreira.reconhecimentos.wco.texto">Participação no encontro sobre empreendedorismo digital e inovação, em São Paulo.</p>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>

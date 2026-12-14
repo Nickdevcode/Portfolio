@@ -116,7 +116,7 @@ function criarDestaque(projeto, posicao) {
 
     const links = criarElemento('div', { classe: 'destaque-links' });
     if (projeto.site) links.append(criarLinkExterno(projeto.site, t('portfolio.site')));
-    links.append(criarLinkExterno(projeto.repositorio, t('portfolio.codigo'), 'github'));
+    if (projeto.repositorio) links.append(criarLinkExterno(projeto.repositorio, t('portfolio.codigo'), 'github'));
 
     info.append(criarMeta(projeto), tituloEl, criarElemento('p', { classe: 'destaque-resumo', texto: resumo }), criarTags(projeto.tecnologias), links);
     artigo.append(criarMidiaDestaque(projeto), info);
@@ -336,12 +336,16 @@ function preencherModal(projeto) {
         site.append(criarElemento('span', { texto: t('portfolio.modal.verSite') }), criarIcone('seta-diagonal'));
         acoes.append(site);
     }
-    const codigo = criarElemento('a', {
-        classe: `botao ${projeto.site ? 'botao--contorno' : 'botao--primario'}`,
-        atributos: { href: projeto.repositorio, target: '_blank', rel: 'noopener noreferrer' }
-    });
-    codigo.append(criarIcone('github'), criarElemento('span', { texto: t('portfolio.modal.verCodigo') }));
-    acoes.append(codigo);
+    if (projeto.repositorio) {
+        const codigo = criarElemento('a', {
+            classe: `botao ${projeto.site ? 'botao--contorno' : 'botao--primario'}`,
+            atributos: { href: projeto.repositorio, target: '_blank', rel: 'noopener noreferrer' }
+        });
+        codigo.append(criarIcone('github'), criarElemento('span', { texto: t('portfolio.modal.verCodigo') }));
+        acoes.append(codigo);
+    } else {
+        acoes.append(criarElemento('p', { classe: 'modal-nota', texto: t('portfolio.codigoPrivado') }));
+    }
 
     // volta a rolagem interna pro topo ao trocar de projeto
     modal.querySelector('.modal-caixa').scrollTop = 0;

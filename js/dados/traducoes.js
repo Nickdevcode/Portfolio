@@ -13,7 +13,7 @@ export const traducoes = {
     pt: {
         // <head>
         'meta.title': 'Nicolas Carvalho · Desenvolvedor front-end e back-end',
-        'meta.descricao': 'Portfólio de Nicolas Carvalho, desenvolvedor front-end e back-end de 18 anos em São Paulo. Sites, APIs e sistemas com JavaScript, Node.js, MySQL e Java.',
+        'meta.descricao': 'Portfólio de Nicolas Carvalho, desenvolvedor front-end e back-end de 18 anos em São Paulo. Robô tutor com IA, SaaS, jogos 3D e APIs com React, Next.js, TypeScript e Node.js.',
 
         // Acessibilidade geral
         'pular': 'Pular para o conteúdo',
@@ -36,7 +36,7 @@ export const traducoes = {
         // Hero
         'hero.status': 'Aberto a projetos freelance',
         'hero.local': 'São Paulo, SP',
-        'hero.subtitulo': 'Desenvolvedor front-end e back-end. Crio interfaces com React e Next.js e APIs com Node.js e MySQL.',
+        'hero.subtitulo': 'Desenvolvedor front-end e back-end. Crio interfaces com React e Next.js, APIs com Node.js e produtos com IA.',
         'hero.verProjetos': 'Ver projetos',
         'hero.baixarCv': 'Baixar CV',
         'cv.pt': 'Português',
@@ -46,7 +46,7 @@ export const traducoes = {
 
         // Sobre
         'sobre.titulo': 'Sobre mim',
-        'sobre.texto': 'Tenho 18 anos, moro em São Paulo, sou PCD e estou no último ano do <mark>técnico em TI integrado ao ensino médio</mark> na UNASP SP. Crio <mark>sites e aplicações web completas e responsivas</mark> com React, Next.js, TypeScript e Tailwind CSS, e cuido do <mark>back-end com Node.js e MySQL</mark>.',
+        'sobre.texto': 'Tenho 18 anos, moro em São Paulo, sou PCD e concluí o <mark>técnico em TI integrado ao ensino médio</mark> na UNASP SP. Crio <mark>sites e aplicações web completas e responsivas</mark> com React, Next.js, TypeScript e Tailwind CSS, e cuido do <mark>back-end com Node.js, MySQL e PostgreSQL</mark>.',
         'sobre.complemento': 'Tenho noções de UX/UI e sigo estudando rumo ao desenvolvimento full-stack. Gosto de desafio, e o sonho é ser full-stack em uma grande empresa ou projeto.',
         'sobre.fato.base.rotulo': 'Base',
         'sobre.fato.base.valor': 'São Paulo, SP',
@@ -66,13 +66,16 @@ export const traducoes = {
         'portfolio.filtro.frontend': 'Front-end',
         'portfolio.filtro.backend': 'Back-end',
         'portfolio.filtro.fullstack': 'Full-stack',
+        'portfolio.filtro.jogos': 'Jogos e 3D',
         'portfolio.filtro.anuncio': '{n} projetos em {filtro}',
         'portfolio.categoria.front-end': 'Front-end',
         'portfolio.categoria.back-end': 'Back-end',
         'portfolio.categoria.full-stack': 'Full-stack',
+        'portfolio.categoria.jogos': 'Jogos e 3D',
         'portfolio.aoVivo': 'No ar',
         'portfolio.site': 'Site',
         'portfolio.codigo': 'Código',
+        'portfolio.codigoPrivado': 'Código privado',
         'portfolio.abrir': 'Abrir detalhes de {titulo}',
         'portfolio.github': 'Mais no GitHub',
         'portfolio.vazio': 'Nenhum projeto nessa categoria por enquanto.',
@@ -85,7 +88,7 @@ export const traducoes = {
 
         // Skills
         'skills.titulo': 'Skills',
-        'skills.intro': 'As tecnologias do meu dia a dia. Pode apertar as teclas, inclusive as do seu teclado.',
+        'skills.intro': 'As tecnologias que uso e estudo. Pode apertar as teclas, inclusive as do seu teclado.',
         'skills.grupo.front': 'Front-end',
         'skills.grupo.back': 'Back-end',
         'skills.grupo.ferramentas': 'Ferramentas',
@@ -110,16 +113,23 @@ export const traducoes = {
         'carreira.trilha.formacao': 'Formação',
         'carreira.trilha.profissional': 'Profissional',
         'carreira.hoje': 'hoje',
-        'carreira.formacao.status': 'Último ano',
+        'carreira.formacao.status': 'Concluído',
         'carreira.formacao.datas': 'jan. 2024 a dez. 2026',
         'carreira.formacao.titulo': 'Técnico em TI integrado ao ensino médio',
         'carreira.formacao.instituicao': 'UNASP SP, Centro Universitário Adventista de São Paulo',
-        'carreira.formacao.descricao': 'Formação técnica junto com o ensino médio: programação, desenvolvimento web, banco de dados, redes e outras áreas essenciais de TI.',
+        'carreira.formacao.descricao': 'Formação técnica junto com o ensino médio: programação, desenvolvimento web, banco de dados, redes e outras áreas essenciais de TI. TCC aprovado com nota 10: a Cogni, robô tutor com inteligência artificial.',
         'carreira.profissional.status': 'Em busca',
         'carreira.profissional.datas': 'A partir de agora',
         'carreira.profissional.titulo': 'Projetos freelance',
         'carreira.profissional.local': 'Web, back-end e sistemas',
         'carreira.profissional.descricao': 'Busco projetos que me deixem aplicar e expandir o que sei. Tenho base intermediária em front-end e back-end e topo desafios com tecnologias diferentes.',
+        'carreira.reconhecimentos.titulo': 'Reconhecimentos',
+        'carreira.reconhecimentos.sipic.titulo': '3º lugar em Tecnologia, III SIPIC',
+        'carreira.reconhecimentos.sipic.texto': 'Simpósio de Pré-Iniciação Científica do UNASP, com o artigo sobre a Cogni. Outubro de 2026.',
+        'carreira.reconhecimentos.tcc.titulo': 'TCC nota 10',
+        'carreira.reconhecimentos.tcc.texto': 'Banca do técnico em TI do UNASP, com a Cogni. Outubro de 2026.',
+        'carreira.reconhecimentos.wco.titulo': 'Criatividade e Inovação, 4 h',
+        'carreira.reconhecimentos.wco.texto': 'Participação no encontro sobre empreendedorismo digital e inovação, em São Paulo.',
 
         // Contato
         'contato.titulo': 'Vamos conversar?',
@@ -138,7 +148,7 @@ export const traducoes = {
     en: {
         // <head>
         'meta.title': 'Nicolas Carvalho · Front-end and back-end developer',
-        'meta.descricao': 'Portfolio of Nicolas Carvalho, an 18-year-old front-end and back-end developer based in São Paulo, Brazil. Websites, APIs and systems with JavaScript, Node.js, MySQL and Java.',
+        'meta.descricao': 'Portfolio of Nicolas Carvalho, an 18-year-old front-end and back-end developer based in São Paulo, Brazil. An AI tutor robot, a SaaS, 3D games and APIs with React, Next.js, TypeScript and Node.js.',
 
         // General accessibility
         'pular': 'Skip to content',
@@ -161,7 +171,7 @@ export const traducoes = {
         // Hero
         'hero.status': 'Open to freelance work',
         'hero.local': 'São Paulo, Brazil',
-        'hero.subtitulo': 'Front-end and back-end developer. I build interfaces with React and Next.js, and APIs with Node.js and MySQL.',
+        'hero.subtitulo': 'Front-end and back-end developer. I build interfaces with React and Next.js, APIs with Node.js and products with AI.',
         'hero.verProjetos': 'See projects',
         'hero.baixarCv': 'Download CV',
         'cv.pt': 'Português',
@@ -171,7 +181,7 @@ export const traducoes = {
 
         // About
         'sobre.titulo': 'About me',
-        'sobre.texto': "I'm 18, based in São Paulo, a person with a disability, and in the final year of an <mark>IT technical program integrated with high school</mark> at UNASP SP. I build <mark>complete, responsive websites and web apps</mark> with React, Next.js, TypeScript and Tailwind CSS, and I handle the <mark>back-end with Node.js and MySQL</mark>.",
+        'sobre.texto': "I'm 18, based in São Paulo, a person with a disability, and I completed an <mark>IT technical program integrated with high school</mark> at UNASP SP. I build <mark>complete, responsive websites and web apps</mark> with React, Next.js, TypeScript and Tailwind CSS, and I handle the <mark>back-end with Node.js, MySQL and PostgreSQL</mark>.",
         'sobre.complemento': 'I have a grasp of UX/UI and keep studying toward full-stack development. I enjoy a challenge, and the dream is to be a full-stack developer at a great company or project.',
         'sobre.fato.base.rotulo': 'Based in',
         'sobre.fato.base.valor': 'São Paulo, Brazil',
@@ -179,7 +189,7 @@ export const traducoes = {
         'sobre.fato.idade.valor': '18',
         'sobre.fato.formacao.rotulo': 'Education',
         'sobre.fato.formacao.valor': 'IT Technician + High School, UNASP SP',
-        'sobre.fato.conclusao.rotulo': 'Graduating',
+        'sobre.fato.conclusao.rotulo': 'Graduated',
         'sobre.fato.conclusao.valor': 'December 2026',
         'sobre.fato.foco.rotulo': 'Focus',
         'sobre.fato.foco.valor': 'Front-end and back-end, heading to full-stack',
@@ -191,13 +201,16 @@ export const traducoes = {
         'portfolio.filtro.frontend': 'Front-end',
         'portfolio.filtro.backend': 'Back-end',
         'portfolio.filtro.fullstack': 'Full-stack',
+        'portfolio.filtro.jogos': 'Games and 3D',
         'portfolio.filtro.anuncio': '{n} projects in {filtro}',
         'portfolio.categoria.front-end': 'Front-end',
         'portfolio.categoria.back-end': 'Back-end',
         'portfolio.categoria.full-stack': 'Full-stack',
+        'portfolio.categoria.jogos': 'Games and 3D',
         'portfolio.aoVivo': 'Live',
         'portfolio.site': 'Website',
         'portfolio.codigo': 'Code',
+        'portfolio.codigoPrivado': 'Private code',
         'portfolio.abrir': 'Open details for {titulo}',
         'portfolio.github': 'More on GitHub',
         'portfolio.vazio': 'No projects in this category yet.',
@@ -210,7 +223,7 @@ export const traducoes = {
 
         // Skills
         'skills.titulo': 'Skills',
-        'skills.intro': 'The tech I use every day. Go ahead and press the keys, even the ones on your own keyboard.',
+        'skills.intro': 'The tech I use and study. Go ahead and press the keys, even the ones on your own keyboard.',
         'skills.grupo.front': 'Front-end',
         'skills.grupo.back': 'Back-end',
         'skills.grupo.ferramentas': 'Tools',
@@ -235,16 +248,23 @@ export const traducoes = {
         'carreira.trilha.formacao': 'Education',
         'carreira.trilha.profissional': 'Work',
         'carreira.hoje': 'today',
-        'carreira.formacao.status': 'Final year',
+        'carreira.formacao.status': 'Completed',
         'carreira.formacao.datas': 'Jan 2024 to Dec 2026',
         'carreira.formacao.titulo': 'IT technical program integrated with high school',
         'carreira.formacao.instituicao': 'UNASP SP, Centro Universitário Adventista de São Paulo',
-        'carreira.formacao.descricao': 'Technical training alongside high school: programming, web development, databases, networking and other core IT areas.',
+        'carreira.formacao.descricao': 'Technical training alongside high school: programming, web development, databases, networking and other core IT areas. Final project graded 10 out of 10: Cogni, an AI-powered tutor robot.',
         'carreira.profissional.status': 'Looking',
         'carreira.profissional.datas': 'Starting now',
         'carreira.profissional.titulo': 'Freelance projects',
         'carreira.profissional.local': 'Web, back-end and systems',
         'carreira.profissional.descricao': "I'm looking for projects that let me apply and expand what I know. I have intermediate skills in both front-end and back-end and I'm up for challenges with different technologies.",
+        'carreira.reconhecimentos.titulo': 'Recognition',
+        'carreira.reconhecimentos.sipic.titulo': '3rd place in Technology, III SIPIC',
+        'carreira.reconhecimentos.sipic.texto': 'UNASP Pre-Scientific Initiation Symposium, with the paper on Cogni. October 2026.',
+        'carreira.reconhecimentos.tcc.titulo': 'Final project: 10 out of 10',
+        'carreira.reconhecimentos.tcc.texto': 'UNASP IT program examination board, with Cogni. October 2026.',
+        'carreira.reconhecimentos.wco.titulo': 'Creativity and Innovation, 4 h',
+        'carreira.reconhecimentos.wco.texto': 'Attended the event on digital entrepreneurship and innovation, in São Paulo.',
 
         // Contact
         'contato.titulo': "Let's talk?",
@@ -267,10 +287,40 @@ export const traducoes = {
  */
 export const textosProjetos = {
     pt: {
+        'cogni': {
+            titulo: 'Cogni',
+            resumo: 'Robô tutor com IA por voz, painel para os pais e um jogo próprio.',
+            descricao: 'TCC nota 10 e 3º lugar em Tecnologia no III SIPIC. A Cogni é um robô que conversa por voz, enxerga e ensina crianças: ESP32 no corpo, servidor em Node.js e modelos da OpenAI para ouvir, pensar e falar. Os pais acompanham tudo pelo Companion, um painel com conversas, progresso e planos de estudo. O projeto ainda tem o Psybot, jogo de ação em 3D feito em Godot. Éramos cinco no grupo e eu desenvolvi o software.'
+        },
+        'newsdev': {
+            titulo: 'NewsDev',
+            resumo: 'Leitor de notícias de tecnologia com tradução e resumo por IA.',
+            descricao: 'SaaS que criei e mantenho: reúne em uma linha do tempo as fontes que cada pessoa escolhe e traduz, resume e lê em voz alta com IA. Também tem servidor MCP próprio, para consultar as notícias direto de assistentes como o Claude. Está em acesso antecipado por convite.'
+        },
+        'dawnroll': {
+            titulo: 'Dawnroll',
+            resumo: 'Jogo 3D no navegador: um besouro rola uma bola que não para de crescer.',
+            descricao: 'Jogo 3D que roda direto no navegador, sem instalar nada. Você é um besouro rola-bosta que empurra uma bola pelo jardim, gruda o que encontra e cresce até a toca. Tem física real com Rapier, modo online, ranking, missões e progresso salvo na nuvem.'
+        },
+        'ringly': {
+            titulo: 'Ringly',
+            resumo: 'Notificações nativas do Windows para quem usa o Claude Code.',
+            descricao: 'Ferramenta de código aberto publicada no npm. Avisa no Windows quando o Claude Code termina, pede permissão ou falha, sem precisar vigiar o terminal. Tem configurador interativo, duas línguas, testes automatizados e site com documentação.'
+        },
+        'dustform': {
+            titulo: 'Dustform',
+            resumo: 'Escreva uma palavra e 180 mil partículas viram a forma dela.',
+            descricao: 'Experimento visual em Three.js: você escreve qualquer coisa e uma nuvem de cerca de 180 mil partículas se transforma naquilo em tempo real. Os shaders em GLSL movem tudo na placa de vídeo, e uma IA escolhe o melhor modelo 3D em catálogos abertos. O código é aberto.'
+        },
         'startech': {
             titulo: 'Startech',
             resumo: 'EduTech de astronomia com planetas 3D, quiz, ranking e login.',
-            descricao: 'Projeto mais complexo desenvolvido durante dois anos do ensino médio. Trabalho EduTech sobre astronomia com planetas 3D, sistema de quiz, ranking de usuários, login, cadastro e diversas funcionalidades interativas.'
+            descricao: 'Projeto desenvolvido durante dois anos do ensino médio. Trabalho EduTech sobre astronomia com planetas 3D, sistema de quiz, ranking de usuários, login, cadastro e diversas funcionalidades interativas.'
+        },
+        'playshelf': {
+            titulo: 'PlayShelf',
+            resumo: 'Estante de jogos: organize, avalie e compare com os amigos.',
+            descricao: 'Um dos meus primeiros projetos completos, feito para aprender. Organiza a coleção de jogos por status, com notas, estatísticas, amigos, busca na base da RAWG e integração com a Steam. Como é um projeto de estudo, mostro em vídeo em vez de abrir o cadastro.'
         },
         'cashflow': {
             titulo: 'Cashflow',
@@ -329,10 +379,40 @@ export const textosProjetos = {
         }
     },
     en: {
+        'cogni': {
+            titulo: 'Cogni',
+            resumo: 'AI voice tutor robot, with a dashboard for parents and its own game.',
+            descricao: 'Final project graded 10 out of 10 and 3rd place in Technology at III SIPIC. Cogni is a robot that talks, sees and teaches children: an ESP32 in the body, a Node.js server and OpenAI models to listen, think and speak. Parents follow along through Companion, a dashboard with conversations, progress and study plans. The project also includes Psybot, a 3D action game made in Godot. We were a team of five and I developed the software.'
+        },
+        'newsdev': {
+            titulo: 'NewsDev',
+            resumo: 'Tech news reader with AI translation and summaries.',
+            descricao: 'A SaaS I created and maintain: it gathers the sources each person picks into one timeline, then translates, summarizes and reads them aloud with AI. It also ships its own MCP server, so you can query the news from assistants like Claude. Currently in invite-only early access.'
+        },
+        'dawnroll': {
+            titulo: 'Dawnroll',
+            resumo: '3D browser game: a beetle rolls a ball that keeps growing.',
+            descricao: 'A 3D game that runs right in the browser, nothing to install. You play a dung beetle pushing a ball through the garden, picking things up and growing all the way to the burrow. It has real physics with Rapier, online mode, leaderboards, quests and cloud saves.'
+        },
+        'ringly': {
+            titulo: 'Ringly',
+            resumo: 'Native Windows notifications for Claude Code users.',
+            descricao: 'An open-source tool published on npm. It notifies you on Windows when Claude Code finishes, asks for permission or fails, so you can stop watching the terminal. It has an interactive setup, two languages, automated tests and a documentation site.'
+        },
+        'dustform': {
+            titulo: 'Dustform',
+            resumo: 'Type a word and 180,000 particles take its shape.',
+            descricao: 'A visual experiment in Three.js: type anything and a cloud of about 180,000 particles turns into it in real time. GLSL shaders move everything on the graphics card, and an AI picks the best 3D model from open catalogs. The code is open source.'
+        },
         'startech': {
             titulo: 'Startech',
             resumo: 'Astronomy EduTech with 3D planets, quizzes, ranking and login.',
-            descricao: 'The most complex project, built over two years of high school. An EduTech project about astronomy with 3D planets, a quiz system, user ranking, login, sign-up and many interactive features.'
+            descricao: 'A project built over two years of high school. An EduTech project about astronomy with 3D planets, a quiz system, user ranking, login, sign-up and many interactive features.'
+        },
+        'playshelf': {
+            titulo: 'PlayShelf',
+            resumo: 'A shelf for your games: organize, rate and compare with friends.',
+            descricao: 'One of my first complete projects, built to learn. It organizes a game collection by status, with ratings, stats, friends, search on the RAWG database and Steam integration. Since it is a study project, I show it on video instead of opening sign-ups.'
         },
         'cashflow': {
             titulo: 'Cashflow',

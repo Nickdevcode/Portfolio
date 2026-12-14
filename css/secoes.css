@@ -1004,6 +1004,8 @@
 .tecla[data-tec='tailwind'] { --cor-marca: #0ea5e9; }
 .tecla[data-tec='nodejs'] { --cor-marca: #5fa04e; }
 .tecla[data-tec='mysql'] { --cor-marca: #00758f; }
+.tecla[data-tec='postgresql'] { --cor-marca: #336791; }
+.tecla[data-tec='docker'] { --cor-marca: #1d63ed; }
 .tecla[data-tec='java'] { --cor-marca: #ea2d2e; }
 .tecla[data-tec='python'] { --cor-marca: #3776ab; }
 .tecla[data-tec='cpp'] { --cor-marca: #00599c; }
@@ -1364,6 +1366,44 @@
 .marco-texto {
     max-width: 52ch;
     color: var(--c-tinta-2);
+}
+
+.reconhecimentos {
+    margin-top: var(--e-8);
+}
+
+.reconhecimentos-rotulo {
+    padding-bottom: var(--e-4);
+    border-bottom: 2px solid var(--c-tinta);
+    color: var(--c-tinta-3);
+    font-family: var(--f-mono);
+    font-size: var(--fs-mono);
+    font-weight: 500;
+}
+
+.reconhecimentos-lista {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--calha);
+    padding-top: var(--e-5);
+}
+
+.reconhecimento-titulo {
+    margin-bottom: var(--e-2);
+    font-weight: 720;
+    line-height: 1.2;
+}
+
+.reconhecimento-texto {
+    max-width: 40ch;
+    color: var(--c-tinta-2);
+}
+
+@media (max-width: 760px) {
+    .reconhecimentos-lista {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: var(--e-5);
+    }
 }
 
 @media (max-width: 760px) {

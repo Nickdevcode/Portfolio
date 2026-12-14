@@ -42,7 +42,7 @@ export function iniciarCarreira() {
     const atualizarRotulo = () => {
         if (!rotulo) return;
         const mes = new Intl.DateTimeFormat(idioma() === 'en' ? 'en-US' : 'pt-BR', { month: 'short', year: 'numeric' }).format(hoje);
-        rotulo.textContent = `${t('carreira.hoje')}: ${mes.replace(/\.?\s*de\s*/i, ' ').replace('.', '')}`;
+        rotulo.textContent = `${t('carreira.hoje')}: ${mes.replace(/\.?\s+de\s+/i, ' ').replace('.', '')}`;
     };
     atualizarRotulo();
     document.addEventListener('idioma:alterado', atualizarRotulo);

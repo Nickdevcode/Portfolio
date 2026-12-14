@@ -79,7 +79,7 @@ Depois é só abrir **http://localhost:4173**.
    ffmpeg -ss 2 -t 10 -i projetos/MeuProjeto.mp4 -an -vf "scale=960:-2,fps=24" -c:v libx264 -crf 30 -pix_fmt yuv420p -movflags +faststart projetos/previas/meu-projeto.mp4
    ```
 
-2. **Dados**: adicione um objeto em `js/dados/projetos.js`. A **ordem importa**: os 3 primeiros viram destaque com vídeo.
+2. **Dados**: adicione um objeto em `js/dados/projetos.js`. A **ordem importa**: os 3 primeiros viram destaque com vídeo. Categorias: `front-end`, `back-end`, `full-stack` e `jogos`. Código fechado? Use `repositorio: null`, e o modal mostra "Código privado".
 3. **Textos**: adicione `titulo`, `resumo` e `descricao` com o mesmo `id` em `js/dados/traducoes.js`, nos **dois idiomas**.
 
 Pronto, o filtro, o índice, o modal e a contagem se ajustam sozinhos. ✨

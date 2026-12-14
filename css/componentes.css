@@ -436,6 +436,13 @@
     color: var(--c-tinta-2);
 }
 
+.modal-nota {
+    align-self: center;
+    color: var(--c-tinta-3);
+    font-family: var(--f-mono);
+    font-size: var(--fs-mono);
+}
+
 .modal-acoes {
     display: flex;
     flex-wrap: wrap;
