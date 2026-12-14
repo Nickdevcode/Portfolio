@@ -463,7 +463,8 @@
         padding: var(--e-5) var(--calha) var(--e-7);
     }
 
+    /* base `auto`: parte da largura do texto, senão três ações espremem e cortam em vez de quebrar linha */
     .modal-acoes .botao {
-        flex: 1;
+        flex: 1 1 auto;
     }
 }

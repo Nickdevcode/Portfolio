@@ -1383,7 +1383,7 @@
 
 .reconhecimentos-lista {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: var(--calha);
     padding-top: var(--e-5);
 }
@@ -1394,9 +1394,30 @@
     line-height: 1.2;
 }
 
+.reconhecimento-link {
+    text-decoration: underline;
+    text-decoration-color: var(--c-sinal);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.22em;
+}
+
+.reconhecimento-link .icone {
+    display: inline-block;
+    margin-left: 0.3em;
+    vertical-align: -0.12em;
+}
+
 .reconhecimento-texto {
     max-width: 40ch;
     color: var(--c-tinta-2);
+}
+
+/* quatro itens: 2 × 2 no tablet, pra nenhum sobrar sozinho na linha */
+@media (max-width: 1080px) {
+    .reconhecimentos-lista {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: var(--e-6);
+    }
 }
 
 @media (max-width: 760px) {

@@ -117,6 +117,7 @@ function criarDestaque(projeto, posicao) {
     const links = criarElemento('div', { classe: 'destaque-links' });
     if (projeto.site) links.append(criarLinkExterno(projeto.site, t('portfolio.site')));
     if (projeto.repositorio) links.append(criarLinkExterno(projeto.repositorio, t('portfolio.codigo'), 'github'));
+    if (projeto.artigo) links.append(criarLinkExterno(projeto.artigo, t('portfolio.artigo')));
 
     info.append(criarMeta(projeto), tituloEl, criarElemento('p', { classe: 'destaque-resumo', texto: resumo }), criarTags(projeto.tecnologias), links);
     artigo.append(criarMidiaDestaque(projeto), info);
@@ -335,6 +336,14 @@ function preencherModal(projeto) {
         });
         site.append(criarElemento('span', { texto: t('portfolio.modal.verSite') }), criarIcone('seta-diagonal'));
         acoes.append(site);
+    }
+    if (projeto.artigo) {
+        const artigo = criarElemento('a', {
+            classe: 'botao botao--contorno',
+            atributos: { href: projeto.artigo, target: '_blank', rel: 'noopener noreferrer' }
+        });
+        artigo.append(criarElemento('span', { texto: t('portfolio.modal.lerArtigo') }), criarIcone('seta-diagonal'));
+        acoes.append(artigo);
     }
     if (projeto.repositorio) {
         const codigo = criarElemento('a', {

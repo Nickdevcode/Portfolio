@@ -75,6 +75,7 @@ export const traducoes = {
         'portfolio.aoVivo': 'No ar',
         'portfolio.site': 'Site',
         'portfolio.codigo': 'Código',
+        'portfolio.artigo': 'Artigo',
         'portfolio.codigoPrivado': 'Código privado',
         'portfolio.abrir': 'Abrir detalhes de {titulo}',
         'portfolio.github': 'Mais no GitHub',
@@ -84,6 +85,7 @@ export const traducoes = {
         'portfolio.modal.proximo': 'Próximo projeto',
         'portfolio.modal.verSite': 'Ver site no ar',
         'portfolio.modal.verCodigo': 'Ver código',
+        'portfolio.modal.lerArtigo': 'Ler artigo',
         'portfolio.modal.posicao': '{atual} de {total}',
 
         // Skills
@@ -126,6 +128,8 @@ export const traducoes = {
         'carreira.reconhecimentos.titulo': 'Reconhecimentos',
         'carreira.reconhecimentos.sipic.titulo': '3º lugar em Tecnologia, III SIPIC',
         'carreira.reconhecimentos.sipic.texto': 'Simpósio de Pré-Iniciação Científica do UNASP, com o artigo sobre a Cogni. Outubro de 2026.',
+        'carreira.reconhecimentos.artigo.titulo': 'Artigo publicado',
+        'carreira.reconhecimentos.artigo.texto': 'Coautor do artigo sobre a Cogni, nos anais do III SIPIC. Dezembro de 2026.',
         'carreira.reconhecimentos.tcc.titulo': 'TCC nota 10',
         'carreira.reconhecimentos.tcc.texto': 'Banca do técnico em TI do UNASP, com a Cogni. Outubro de 2026.',
         'carreira.reconhecimentos.wco.titulo': 'Criatividade e Inovação, 4 h',
@@ -210,6 +214,7 @@ export const traducoes = {
         'portfolio.aoVivo': 'Live',
         'portfolio.site': 'Website',
         'portfolio.codigo': 'Code',
+        'portfolio.artigo': 'Paper',
         'portfolio.codigoPrivado': 'Private code',
         'portfolio.abrir': 'Open details for {titulo}',
         'portfolio.github': 'More on GitHub',
@@ -219,6 +224,7 @@ export const traducoes = {
         'portfolio.modal.proximo': 'Next project',
         'portfolio.modal.verSite': 'Visit live site',
         'portfolio.modal.verCodigo': 'View code',
+        'portfolio.modal.lerArtigo': 'Read paper (PT)',
         'portfolio.modal.posicao': '{atual} of {total}',
 
         // Skills
@@ -261,6 +267,8 @@ export const traducoes = {
         'carreira.reconhecimentos.titulo': 'Recognition',
         'carreira.reconhecimentos.sipic.titulo': '3rd place in Technology, III SIPIC',
         'carreira.reconhecimentos.sipic.texto': 'UNASP Pre-Scientific Initiation Symposium, with the paper on Cogni. October 2026.',
+        'carreira.reconhecimentos.artigo.titulo': 'Published paper',
+        'carreira.reconhecimentos.artigo.texto': 'Co-author of the paper on Cogni, in the III SIPIC proceedings. December 2026.',
         'carreira.reconhecimentos.tcc.titulo': 'Final project: 10 out of 10',
         'carreira.reconhecimentos.tcc.texto': 'UNASP IT program examination board, with Cogni. October 2026.',
         'carreira.reconhecimentos.wco.titulo': 'Creativity and Innovation, 4 h',
@@ -290,7 +298,7 @@ export const textosProjetos = {
         'cogni': {
             titulo: 'Cogni',
             resumo: 'Robô tutor com IA por voz, painel para os pais e um jogo próprio.',
-            descricao: 'TCC nota 10 e 3º lugar em Tecnologia no III SIPIC. A Cogni é um robô que conversa por voz, enxerga e ensina crianças: ESP32 no corpo, servidor em Node.js e modelos da OpenAI para ouvir, pensar e falar. Os pais acompanham tudo pelo Companion, um painel com conversas, progresso e planos de estudo. O projeto ainda tem o Psybot, jogo de ação em 3D feito em Godot. Éramos cinco no grupo e eu desenvolvi o software.'
+            descricao: 'TCC nota 10 e 3º lugar em Tecnologia no III SIPIC, com artigo publicado nos anais. A Cogni é um robô que conversa por voz, enxerga e ensina crianças: ESP32 no corpo, servidor em Node.js e modelos da OpenAI para ouvir, pensar e falar. Os pais acompanham tudo pelo Companion, um painel com conversas, progresso e planos de estudo. O projeto ainda tem o Psybot, jogo de ação em 3D feito em Godot. Éramos cinco no grupo e eu desenvolvi o software.'
         },
         'newsdev': {
             titulo: 'NewsDev',
@@ -382,7 +390,7 @@ export const textosProjetos = {
         'cogni': {
             titulo: 'Cogni',
             resumo: 'AI voice tutor robot, with a dashboard for parents and its own game.',
-            descricao: 'Final project graded 10 out of 10 and 3rd place in Technology at III SIPIC. Cogni is a robot that talks, sees and teaches children: an ESP32 in the body, a Node.js server and OpenAI models to listen, think and speak. Parents follow along through Companion, a dashboard with conversations, progress and study plans. The project also includes Psybot, a 3D action game made in Godot. We were a team of five and I developed the software.'
+            descricao: 'Final project graded 10 out of 10 and 3rd place in Technology at III SIPIC, with a paper published in the proceedings. Cogni is a robot that talks, sees and teaches children: an ESP32 in the body, a Node.js server and OpenAI models to listen, think and speak. Parents follow along through Companion, a dashboard with conversations, progress and study plans. The project also includes Psybot, a 3D action game made in Godot. We were a team of five and I developed the software.'
         },
         'newsdev': {
             titulo: 'NewsDev',

@@ -10,6 +10,7 @@
  *  - completo: mídia original exibida no modal
  *
  * `repositorio: null` = código privado (o modal avisa); `site: null` = sem versão pública.
+ * `artigo` (opcional) = endereço do artigo científico publicado sobre o projeto.
  *
  * @typedef {'front-end'|'back-end'|'full-stack'|'jogos'} Categoria
  * @typedef {{
@@ -20,7 +21,8 @@
  *   previa: string|null,
  *   completo: { tipo: 'video'|'imagem', src: string },
  *   repositorio: string|null,
- *   site: string|null
+ *   site: string|null,
+ *   artigo?: string
  * }} Projeto
  */
 
@@ -34,7 +36,8 @@ export const projetos = [
         previa: 'projetos/previas/cogni.mp4',
         completo: { tipo: 'video', src: 'projetos/cogni.mp4' },
         repositorio: null,
-        site: 'https://cogniapp.vercel.app/'
+        site: 'https://cogniapp.vercel.app/',
+        artigo: 'https://eventos.unasp.edu.br/anais/sipic2026/1885835'
     },
     {
         id: 'newsdev',
