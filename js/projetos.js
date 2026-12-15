@@ -1,7 +1,8 @@
 /**
  * PROJETOS
  * - Renderiza os 3 primeiros do filtro como destaques (com vídeo) e o resto
- *   como índice. Re-renderiza ao trocar filtro ou idioma.
+ *   como índice. Exercícios de aula (`estudo: true`) vão para um <details>
+ *   recolhido no fim. Re-renderiza ao trocar filtro ou idioma.
  * - Vídeos dos destaques só carregam/tocam quando aparecem na tela.
  * - No índice, uma prévia acompanha o cursor (só em telas com mouse).
  * - Modal com navegação anterior/próximo (botões e setas do teclado).
@@ -29,6 +30,17 @@ const elementos = {};
 
 /** Projetos do filtro ativo, na ordem de relevância do catálogo. */
 const filtrar = (filtro) => (filtro === 'todos' ? projetos : projetos.filter((p) => p.categoria === filtro));
+
+/**
+ * Separa a vitrine dos exercícios de aula. Se o filtro só tiver exercícios
+ * (ex.: Front-end), eles viram a vitrine: melhor que destaques vazios.
+ * @param {import('./dados/projetos.js').Projeto[]} lista
+ */
+function separarEstudos(lista) {
+    const vitrine = lista.filter((p) => !p.estudo);
+    const estudos = lista.filter((p) => p.estudo);
+    return vitrine.length > 0 ? { vitrine, estudos } : { vitrine: estudos, estudos: [] };
+}
 
 /* ---------------------------------------------------------------------------
    Peças compartilhadas
@@ -165,7 +177,9 @@ function criarItemIndice(projeto) {
  *   trocas de filtro/idioma aparecem direto (o cross-fade fica com a View Transition).
  */
 function renderizar({ revelarAoRolar = false } = {}) {
-    listaAtual = filtrar(filtroAtivo);
+    const { vitrine, estudos } = separarEstudos(filtrar(filtroAtivo));
+    // o modal navega pela vitrine e depois pelos estudos, na ordem da tela
+    listaAtual = [...vitrine, ...estudos];
     const { destaques, indice } = elementos;
 
     destaques.querySelectorAll('video').forEach((video) => observadorVideos?.unobserve(video));
@@ -176,8 +190,9 @@ function renderizar({ revelarAoRolar = false } = {}) {
         destaques.append(criarElemento('p', { classe: 'projetos-vazio', texto: t('portfolio.vazio') }));
     }
 
-    listaAtual.slice(0, QUANTIDADE_DESTAQUES).forEach((projeto, i) => destaques.append(criarDestaque(projeto, i)));
-    listaAtual.slice(QUANTIDADE_DESTAQUES).forEach((projeto) => indice.append(criarItemIndice(projeto)));
+    vitrine.slice(0, QUANTIDADE_DESTAQUES).forEach((projeto, i) => destaques.append(criarDestaque(projeto, i)));
+    vitrine.slice(QUANTIDADE_DESTAQUES).forEach((projeto) => indice.append(criarItemIndice(projeto)));
+    renderizarEstudos(estudos);
 
     const novos = [...destaques.querySelectorAll('[data-revelar]'), ...indice.querySelectorAll('[data-revelar]')];
     if (revelarAoRolar) {
@@ -185,6 +200,23 @@ function renderizar({ revelarAoRolar = false } = {}) {
     } else {
         novos.forEach((el) => el.classList.add('visivel'));
     }
+}
+
+/** Preenche o bloco recolhido; some quando o filtro não tem exercícios. */
+function renderizarEstudos(estudos) {
+    const { estudosBloco, estudosLista, estudosContagem } = elementos;
+    if (!estudosBloco) return;
+
+    estudosBloco.hidden = estudos.length === 0;
+    estudosContagem.textContent = String(estudos.length);
+    estudosLista.replaceChildren(
+        ...estudos.map((projeto) => {
+            const item = criarItemIndice(projeto);
+            // dentro do <details> fechado o observer não enxerga nada: já nasce visível
+            item.classList.add('visivel');
+            return item;
+        })
+    );
 }
 
 function aplicarFiltro(filtro, botao) {
@@ -199,7 +231,9 @@ function aplicarFiltro(filtro, botao) {
         renderizar();
     }
 
-    elementos.anuncio.textContent = t('portfolio.filtro.anuncio', { n: listaAtual.length, filtro: botao.textContent.trim() });
+    // conta pelo filtro novo: com View Transition, renderizar() só roda depois desta linha
+    const total = filtrar(filtro).length;
+    elementos.anuncio.textContent = t('portfolio.filtro.anuncio', { n: total, filtro: botao.textContent.trim() });
 }
 
 /* ---------------------------------------------------------------------------
@@ -263,9 +297,12 @@ function animarPrevia() {
 
 function iniciarPrevia() {
     previa.el = document.querySelector('.previa-flutuante');
-    const indice = elementos.indice;
-    if (!previa.el || !indice) return;
+    if (!previa.el) return;
+    [elementos.indice, elementos.estudosLista].filter(Boolean).forEach(acompanharCursor);
+}
 
+/** Liga a prévia flutuante a uma lista de projetos. */
+function acompanharCursor(indice) {
     indice.addEventListener('pointermove', (evento) => {
         if (!temPonteiroFino() || prefereMenosMovimento()) return;
         previa.alvo.x = evento.clientX;
@@ -414,6 +451,9 @@ function iniciarModal() {
 export function iniciarProjetos() {
     elementos.destaques = document.getElementById('destaques');
     elementos.indice = document.getElementById('indice-projetos');
+    elementos.estudosBloco = document.getElementById('estudos-projetos');
+    elementos.estudosLista = document.getElementById('indice-estudos');
+    elementos.estudosContagem = document.getElementById('estudos-contagem');
     elementos.anuncio = document.getElementById('anuncio-filtro');
     elementos.modal = document.getElementById('modal-projeto');
     elementos.filtros = Array.from(document.querySelectorAll('[data-filtro]'));

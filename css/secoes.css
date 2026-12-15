@@ -769,6 +769,114 @@
     transform: rotate(45deg);
 }
 
+/* ---------- Estudos e exercícios (recolhido) ---------- */
+.estudos {
+    margin-top: var(--e-8);
+    border-top: 1px solid var(--c-linha-forte);
+    border-bottom: 1px solid var(--c-linha-forte);
+}
+
+.estudos[hidden] {
+    display: none;
+}
+
+.estudos-resumo {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 2.05fr) 2.5rem;
+    align-items: center;
+    gap: var(--calha);
+    padding: var(--e-5) var(--e-2);
+    cursor: pointer;
+    list-style: none;
+    transition: background-color var(--dur-2) var(--ease-padrao);
+}
+
+/* tira o triângulo nativo; o ícone da direita faz esse papel */
+.estudos-resumo::-webkit-details-marker {
+    display: none;
+}
+
+.estudos-resumo:hover {
+    background: var(--c-papel-2);
+}
+
+.estudos-titulo {
+    display: inline-flex;
+    align-items: baseline;
+    gap: var(--e-3);
+    font-size: var(--fs-grande);
+    font-stretch: var(--largura-semi);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.estudos-contagem {
+    color: var(--c-sinal-texto);
+    font-family: var(--f-mono);
+    font-size: var(--fs-mono);
+    font-weight: 400;
+}
+
+.estudos-nota {
+    color: var(--c-tinta-3);
+    font-size: var(--fs-pequeno);
+    line-height: 1.45;
+}
+
+.estudos-icone {
+    justify-self: end;
+    display: inline-grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--raio-pilula);
+    border: 1px solid var(--c-linha);
+    transition:
+        transform var(--dur-3) var(--ease-mola),
+        background-color var(--dur-2) var(--ease-padrao),
+        border-color var(--dur-2) var(--ease-padrao);
+}
+
+.estudos-resumo:hover .estudos-icone {
+    border-color: var(--c-linha-forte);
+}
+
+.estudos[open] .estudos-icone {
+    transform: rotate(180deg);
+}
+
+/* a lista interna já está dentro das bordas do bloco */
+.indice--estudos {
+    margin-top: 0;
+}
+
+.indice--estudos li:last-child .indice-item {
+    border-bottom: 0;
+}
+
+@media (max-width: 760px) {
+    .estudos-resumo {
+        grid-template-columns: minmax(0, 1fr) 2.5rem;
+        row-gap: var(--e-1);
+        padding-inline: 0;
+    }
+
+    .estudos-nota {
+        grid-column: 1;
+    }
+
+    .estudos-icone {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .estudos-icone {
+        transition: none;
+    }
+}
+
 .projetos-vazio {
     grid-column: 1 / -1;
     padding: var(--e-8) 0;

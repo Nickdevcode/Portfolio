@@ -11,6 +11,8 @@
  *
  * `repositorio: null` = código privado (o modal avisa); `site: null` = sem versão pública.
  * `artigo` (opcional) = endereço do artigo científico publicado sobre o projeto.
+ * `estudo` (opcional) = exercício de aula: fica no bloco recolhido "Estudos e exercícios",
+ *   fora da vitrine, para os projetos fortes não se diluírem no meio dos exercícios.
  *
  * @typedef {'front-end'|'back-end'|'full-stack'|'jogos'} Categoria
  * @typedef {{
@@ -22,7 +24,8 @@
  *   completo: { tipo: 'video'|'imagem', src: string },
  *   repositorio: string|null,
  *   site: string|null,
- *   artigo?: string
+ *   artigo?: string,
+ *   estudo?: boolean
  * }} Projeto
  */
 
@@ -102,6 +105,7 @@ export const projetos = [
     },
     {
         id: 'cashflow',
+        estudo: true,
         // Era "full-stack", mas o repositório é só HTML/CSS/JS (sem servidor).
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
@@ -113,6 +117,7 @@ export const projetos = [
     },
     {
         id: 'api-crud',
+        estudo: true,
         categoria: 'back-end',
         tecnologias: ['Node.js', 'Express', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
         capa: 'projetos/capas/api-crud.webp',
@@ -123,6 +128,7 @@ export const projetos = [
     },
     {
         id: 'impressora-elgin',
+        estudo: true,
         categoria: 'back-end',
         tecnologias: ['Java'],
         capa: 'projetos/capas/impressora-elgin.webp',
@@ -133,6 +139,7 @@ export const projetos = [
     },
     {
         id: 'api-boas-vindas',
+        estudo: true,
         categoria: 'back-end',
         tecnologias: ['Node.js', 'Express', 'JavaScript', 'HTML', 'CSS'],
         capa: 'projetos/capas/api-boas-vindas.webp',
@@ -143,6 +150,7 @@ export const projetos = [
     },
     {
         id: 'noticias',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         capa: 'projetos/capas/noticias.webp',
@@ -153,6 +161,7 @@ export const projetos = [
     },
     {
         id: 'login',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         capa: 'projetos/capas/login.webp',
@@ -163,6 +172,7 @@ export const projetos = [
     },
     {
         id: 'feedback',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS', 'JavaScript'],
         capa: 'projetos/capas/feedback.webp',
@@ -173,6 +183,7 @@ export const projetos = [
     },
     {
         id: 'carros',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS'],
         capa: 'projetos/capas/carros.webp',
@@ -183,6 +194,7 @@ export const projetos = [
     },
     {
         id: 'resultados',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS'],
         capa: 'projetos/capas/resultados.webp',
@@ -193,6 +205,7 @@ export const projetos = [
     },
     {
         id: 'receita',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS'],
         capa: 'projetos/capas/receita.webp',
@@ -203,6 +216,7 @@ export const projetos = [
     },
     {
         id: 'links',
+        estudo: true,
         categoria: 'front-end',
         tecnologias: ['HTML', 'CSS'],
         capa: 'projetos/capas/links.webp',
