@@ -302,7 +302,7 @@ export const textosProjetos = {
         'cogni': {
             titulo: 'Cogni',
             resumo: 'Robô tutor com IA por voz, painel para os pais e um jogo próprio.',
-            descricao: 'TCC nota 10 e 3º lugar em Tecnologia no III SIPIC, com artigo publicado nos anais. A Cogni é um robô que conversa por voz, enxerga e ensina crianças: ESP32 no corpo, servidor em Node.js e modelos da OpenAI para ouvir, pensar e falar. Os pais acompanham tudo pelo Companion, um painel com conversas, progresso e planos de estudo. O projeto ainda tem o Psybot, jogo de ação em 3D feito em Godot. Éramos cinco no grupo e eu desenvolvi o software.'
+            descricao: 'TCC nota 10 e 1º lugar na banca, 3º lugar em Tecnologia no III SIPIC, com artigo publicado nos anais. A Cogni é um robô que conversa por voz, enxerga e ensina crianças: ESP32 no corpo, servidor em Node.js e modelos da OpenAI para ouvir, pensar e falar. Os pais acompanham tudo pelo Companion, um painel com conversas, progresso e planos de estudo. O projeto ainda tem o Psybot, jogo de ação em 3D feito em Godot. Eu idealizei o projeto, liderei o grupo de cinco e desenvolvi o software.'
         },
         'newsdev': {
             titulo: 'NewsDev',
@@ -394,7 +394,7 @@ export const textosProjetos = {
         'cogni': {
             titulo: 'Cogni',
             resumo: 'AI voice tutor robot, with a dashboard for parents and its own game.',
-            descricao: 'Final project graded 10 out of 10 and 3rd place in Technology at III SIPIC, with a paper published in the proceedings. Cogni is a robot that talks, sees and teaches children: an ESP32 in the body, a Node.js server and OpenAI models to listen, think and speak. Parents follow along through Companion, a dashboard with conversations, progress and study plans. The project also includes Psybot, a 3D action game made in Godot. We were a team of five and I developed the software.'
+            descricao: 'Final project graded 10 out of 10 and ranked 1st by the examining board, 3rd place in Technology at III SIPIC, with a paper published in the proceedings. Cogni is a robot that talks, sees and teaches children: an ESP32 in the body, a Node.js server and OpenAI models to listen, think and speak. Parents follow along through Companion, a dashboard with conversations, progress and study plans. The project also includes Psybot, a 3D action game made in Godot. I came up with the project, led a team of five and developed the software.'
         },
         'newsdev': {
             titulo: 'NewsDev',
